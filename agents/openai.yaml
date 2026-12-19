@@ -1,0 +1,6 @@
+interface:
+  display_name: "锁脸Skill"
+  short_description: "按参考图生成八格锁脸表与全身转面表，按需增加发型对照表"
+  default_prompt: "用 $face-lock 给我上传的人物图制作锁脸参考图。"
+policy:
+  allow_implicit_invocation: true
